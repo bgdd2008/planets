@@ -1,0 +1,79 @@
+.planet-container {
+  background-color: #070724;
+  color: white;
+  min-height: 100vh;
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.planet-image-section {
+  margin-top: 40px;
+}
+
+.planet-image {
+  width: 350px;
+  height: auto;
+}
+
+.planet-info {
+  max-width: 500px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.planet-name {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.planet-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.8);
+}
+
+.planet-source {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #838391;
+}
+
+.planet-source a {
+  color: #419ebb;
+  text-decoration: underline;
+}
+
+.planet-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 80px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 20px 40px;
+  min-width: 200px;
+  text-align: center;
+  border-radius: 4px;
+  background-color: #0d0d2b;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.stat-value {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8px;
+}
